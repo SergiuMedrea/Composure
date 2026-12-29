@@ -152,16 +152,16 @@ figcaption { font-size: 1rem; line-height: 1.4; margin-top: 10px; }
 .air .a { width: 0.95%; min-width: 5px; background: var(--red); }
 
 /* Silence: after Cage. Three empty fields between thin lines. */
-.silence { padding-block: clamp(80px, 12vw, 180px); }
-.score { display: grid; grid-template-columns: 1fr 3fr 2fr; height: clamp(220px, 34vw, 440px); border-left: 1px solid var(--ink); }
+.score { display: grid; grid-template-columns: 1fr 3fr 2fr; height: clamp(110px, 14vw, 180px); border-left: 1px solid var(--ink); }
 .score i { border-right: 1px solid var(--ink); }
-.silence .words { margin-top: 32px; }
+.silence figure { margin-top: 36px; }
 .silence h2 { margin-bottom: 14px; }
 
 /* Impossible */
 .impossible { padding: 0; }
+.impossible > h2 { max-width: calc(1240px + 2 * var(--gap)); padding: 0 var(--gap) 36px; }
 .impossible > .two { max-width: none; display: grid; grid-template-columns: 1fr 1fr; }
-.two article { padding: clamp(48px, 7vw, 96px) var(--gap); display: grid; gap: 28px; align-content: end; }
+.two article { padding: clamp(48px, 7vw, 96px) var(--gap); display: grid; gap: 20px; align-content: start; }
 .two h3 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .memory { background: #f1d9b5; }
 .shadow { background: #15161a; color: var(--white); }
