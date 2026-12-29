@@ -124,7 +124,8 @@ fieldset b { font-weight: 600; }
 .steps li { min-height: calc(170px + var(--n) * 34px); padding: 14px; line-height: 1.3; border-right: var(--line) solid var(--ink); border-top: var(--line) solid var(--ink); }
 .steps li:first-child { border-left: var(--line) solid var(--ink); }
 .steps b { display: block; font-size: 1.3rem; font-weight: 600; margin-bottom: 4px; }
-.steps .now { background: var(--red); color: var(--white); }
+.steps .now1 { background: var(--red); color: var(--white); }
+.steps .now2 { background: var(--blue); color: var(--white); }
 
 /* Pictures */
 .pictures { background: var(--grey); }
